@@ -11,7 +11,7 @@
   "voice": "mid",
   "speed": 0.85,
   "dict": [
-   "任/(ren4)"
+   "任平生/(ren4)(ping2)(sheng1)"
   ]
  },
  {
@@ -24,8 +24,7 @@
   "id": "v4",
   "text": "日啖荔枝三百颗，<#0.3#>不辞长作岭南人。",
   "voice": "mid",
-  "speed": 0.95,
-  "emotion": "happy",
+  "speed": 0.85,
   "dict": [
    "啖/(dan4)"
   ]

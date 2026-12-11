@@ -4,7 +4,7 @@
 用法：python scripts/tts.py [voice/lines.json] [work/voice]
 lines.json 每项：{id, text, voice: young|mid|old, speed, emotion?, dict?}
   - voice 对应 voice/voices.json 里的音色 ID（mid / old 需先运行 voice_design.py 生成）
-  - dict 是多音字标注，例如 ["任/(ren4)"]。不标注时 MiniMax 会把"任平生"读成 rén。
+  - dict 是多音字标注。要连词一起标，例如 ["任平生/(ren4)(ping2)(sheng1)"]；只标单字不一定生效。
   - text 里的 <#0.3#> 表示停顿 0.3 秒
 需要环境变量 MINIMAX_API_KEY。
 """
