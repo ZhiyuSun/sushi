@@ -54,7 +54,7 @@ function stone(t, t0, t1, place, year, right) {
   ctx.restore();
 }
 function hook(t) {
-  const L = [['他叫苏轼', .6], ['一生被贬了十几次', 2.0], ['最后只写下三个地名', 3.4]];
+  const L = [['他叫苏轼', .6], ['一生三次被贬　越贬越远', 2.0], ['最后只写下三个地名', 3.4]];
   L.forEach(([s, t0], i) => {
     const a = ss(seg(t, t0, t0 + .9)) * (1 - ss(seg(t, 5.9, 6.8))); if (a <= 0) return;
     ctx.save(); ctx.globalAlpha = a; ctx.textAlign = 'center'; ctx.font = '400 46px "Noto Serif SC"'; ctx.fillStyle = '#efe6d2';
