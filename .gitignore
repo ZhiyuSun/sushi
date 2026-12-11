@@ -1,0 +1,18 @@
+# 密钥
+.env
+*.key
+.arkkey
+.mmkey
+
+# 生成产物（体积大，且是 AI 生成内容，不进仓库）
+work/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+
+# 依赖
+node_modules/
+__pycache__/

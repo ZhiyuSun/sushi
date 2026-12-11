@@ -1,0 +1,9 @@
+{
+  "name": "sushi-overlay",
+  "private": true,
+  "description": "书法字幕层用到的字体（均为 SIL OFL 许可）",
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.0.0",
+    "@fontsource/noto-serif-sc": "^5.0.0"
+  }
+}
